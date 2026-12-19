@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>スキリスト — BOOTH Package Linker</title>
+    <link rel="canonical" href="https://booth-package-linker.buildsoft.jp/features/wishlist" />
+    <meta http-equiv="refresh" content="0; url=/features/wishlist" />
+    <script>
+      (function () {
+        var base = "/features/wishlist";
+        var map = {"価格の推移":"/features/wishlist/price-check#価格の推移グラフ","価格の推移グラフ":"/features/wishlist/price-check#価格の推移グラフ","値下げタグと通知":"/features/wishlist/price-check#値下げタグと通知"};
+        var rawHash = window.location.hash ? window.location.hash.slice(1) : "";
+        var decoded = "";
+        try {
+          decoded = decodeURIComponent(rawHash);
+        } catch (e) {
+          decoded = rawHash;
+        }
+        var dest = decoded && map[decoded] ? map[decoded] : base + (rawHash ? "#" + rawHash : "");
+        window.location.replace(dest);
+      })();
+    </script>
+  </head>
+  <body>
+    <p>このページは移動しました。<a href="/features/wishlist">スキリスト</a> へ自動的に移動します。</p>
+  </body>
+</html>

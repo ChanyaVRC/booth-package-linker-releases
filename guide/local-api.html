@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ローカル API — BOOTH Package Linker</title>
+    <link rel="canonical" href="https://booth-package-linker.buildsoft.jp/local-api/" />
+    <meta http-equiv="refresh" content="0; url=/local-api/" />
+    <script>
+      (function () {
+        var base = "/local-api/";
+        var map = {
+          "クイックスタート": "/local-api/setup",
+          "有効化と接続情報": "/local-api/setup",
+          "v1-エンドポイントリファレンス": "/local-api/endpoints",
+          "エンドポイント-v1": "/local-api/endpoints",
+          "共通仕様": "/local-api/endpoints",
+          "無認証エンドポイント": "/local-api/endpoints#無認証",
+          "read-only-エンドポイント-要-bearer-認証": "/local-api/endpoints#read-only-要-bearer-認証",
+          "操作系エンドポイント-要-bearer-認証-外部アプリからの操作を許可する-on": "/local-api/endpoints#操作系-要-bearer-認証-操作許可-on",
+          "共通エラー形式とエラーコード一覧": "/local-api/examples/errors#エラーコード一覧",
+          "エラーコード一覧": "/local-api/examples/errors#エラーコード一覧",
+          "トラブルシューティング": "/local-api/examples/errors#よくあるトラブル",
+          "セキュリティモデル": "/local-api/#セキュリティモデル"
+        };
+        var rawHash = window.location.hash ? window.location.hash.slice(1) : "";
+        var decoded = "";
+        try {
+          decoded = decodeURIComponent(rawHash);
+        } catch (e) {
+          decoded = rawHash;
+        }
+        var dest = decoded && map[decoded] ? map[decoded] : base + (rawHash ? "#" + rawHash : "");
+        window.location.replace(dest);
+      })();
+    </script>
+  </head>
+  <body>
+    <p>このページは移動しました。<a href="/local-api/">ローカル API</a> へ自動的に移動します。</p>
+  </body>
+</html>
